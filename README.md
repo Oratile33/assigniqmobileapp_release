@@ -1,7 +1,7 @@
 # 📱 AssignIQ Mobile App (Android Release)
 
 Welcome to the official release of the **AssignIQ Mobile App for Android**!  
-This app brings the power of AssignIQ directly to your mobile device, helping you manage assignments and stay organized on the go.
+This app brings the power of AssignIQ directly to your mobile device, helping you manage your Teams assignments and stay organized on the go.
 
 ---
 
